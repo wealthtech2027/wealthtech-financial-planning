@@ -8,49 +8,122 @@
 	--font-display: 'Heebo', system-ui, sans-serif;
 	--font-mono: 'JetBrains Mono', ui-monospace, monospace;
 
-	/* Brand Colors - Midnight Navy & Gold (dark premium) */
+	/* Brand Colors - Midnight Navy & Gold (warm light base, dark accent sections) */
 	--color-navy: #0f1d3d;
 	--color-navy-light: #1a2c55;
 	--color-navy-dark: #070e20;
-	--color-gold: #d4a853;
-	--color-gold-light: #e8c47c;
-	--color-gold-dark: #b8903f;
+	--color-gold: #9c7420;
+	--color-gold-light: #b8903f;
+	--color-gold-dark: #7d5d17;
 
 	/* Neutral Colors */
-	--color-slate: #9aa6bf;
-	--color-slate-light: #c3cbdb;
+	--color-slate: #55607a;
+	--color-slate-light: #8b94a8;
 
-	/* Surfaces (darkest → raised) */
-	--color-surface: #0b1530;
-	--color-surface-2: #081124;
-	--color-surface-3: #13214a;
+	/* Surfaces (page -> raised) */
+	--color-surface: #faf7f0;
+	--color-surface-2: #f1ecdf;
+	--color-surface-3: #e7e0cf;
 
 	/* Text */
-	--color-ink: #f3eee3;
-	--color-ink-muted: #9aa6bf;
+	--color-ink: #0f1d3d;
+	--color-ink-muted: #55607a;
 
 	/* Background & Surface */
-	--color-background: #081124;
-	--color-foreground: #f3eee3;
-	--color-muted: #081124;
-	--color-muted-foreground: #9aa6bf;
+	--color-background: #faf7f0;
+	--color-foreground: #0f1d3d;
+	--color-muted: #f1ecdf;
+	--color-muted-foreground: #55607a;
 
 	/* Border */
-	--color-border: #ffffff1a;
+	--color-border: #0f1d3d1f;
 
 	/* Semantic */
-	--color-primary: #d4a853;
-	--color-primary-foreground: #070e20;
-	--color-secondary: #13214a;
-	--color-secondary-foreground: #f3eee3;
+	--color-primary: #9c7420;
+	--color-primary-foreground: #ffffff;
+	--color-secondary: #e7e0cf;
+	--color-secondary-foreground: #0f1d3d;
+
+	/* "white" flips to navy on light areas so text-white/NN, bg-white/NN, border-white/NN
+	   written for the dark design keep working. Dark sections restore real white. */
+	--color-white: #0f1d3d;
 
 	/* Animation */
 	--animate-marquee: marquee 30s linear infinite;
 }
 
-/* Dark premium base */
+/* Light base + decorative variables */
+:root {
+  --grid-line: #0f1d3d0d;
+  --card-a: #ffffff;
+  --card-b: #fbf8f1;
+  --card-line: #0f1d3d1a;
+  --card-shadow: 0 1px 2px #0f1d3d0f, 0 12px 32px -16px #0f1d3d26;
+  --chart-grid: #0f1d3d14;
+  --tooltip-bg: #ffffff;
+  --gold-grad: linear-gradient(100deg, #7d5d17, #b8903f 45%, #9c7420 70%, #7d5d17);
+  --field-bg: #ffffff;
+  --placeholder: #55607a99;
+  --logo-invert: 0;
+}
+
+/* Dark sections: restore the original dark-premium palette inside them */
+.theme-dark,
+.bg-navy,
+.bg-navy-dark,
+.bg-navy-light,
+.hero-tech,
+.cta-glow,
+.panel-accent,
+.glass-panel,
+[class~="bg-green-500"],
+[class~="bg-green-600"],
+[class~="bg-emerald-500"],
+[class~="bg-emerald-600"],
+[class~="bg-red-500"],
+[class~="bg-blue-600"],
+[class~="bg-blue-700"],
+[class~="bg-[#25D366]"] {
+  --color-gold: #d4a853;
+  --color-gold-light: #e8c47c;
+  --color-gold-dark: #b8903f;
+  --color-slate: #9aa6bf;
+  --color-slate-light: #c3cbdb;
+  --color-surface: #0b1530;
+  --color-surface-2: #081124;
+  --color-surface-3: #13214a;
+  --color-ink: #f3eee3;
+  --color-ink-muted: #9aa6bf;
+  --color-background: #081124;
+  --color-foreground: #f3eee3;
+  --color-muted: #081124;
+  --color-muted-foreground: #9aa6bf;
+  --color-border: #ffffff1a;
+  --color-primary: #d4a853;
+  --color-primary-foreground: #070e20;
+  --color-secondary: #13214a;
+  --color-secondary-foreground: #f3eee3;
+  --color-white: #ffffff;
+  --grid-line: #ffffff0a;
+  --card-a: #0f1c3d;
+  --card-b: #0a142c;
+  --card-line: #ffffff14;
+  --card-shadow: none;
+  --chart-grid: #ffffff14;
+  --tooltip-bg: #0b1530;
+  --gold-grad: linear-gradient(100deg, #b8903f, #f3d48c 45%, #d4a853 70%, #b8903f);
+  --field-bg: #081124;
+  --placeholder: #9aa6bf99;
+  --logo-invert: 1;
+  color: var(--color-ink);
+}
+
+.logo-mono {
+  filter: brightness(0) invert(var(--logo-invert));
+}
+
 html {
-  color-scheme: dark;
+  color-scheme: light;
   background-color: var(--color-background);
 }
 
@@ -71,32 +144,32 @@ h1, h2 {
 }
 
 input, select, textarea {
-  background-color: var(--color-surface-2);
+  background-color: var(--field-bg);
   color: var(--color-ink);
 }
 
 input::placeholder, textarea::placeholder {
-  color: #9aa6bf99;
+  color: var(--placeholder);
 }
 
-/* Recharts on dark */
+/* Recharts */
 .recharts-cartesian-grid line {
-  stroke: #ffffff14;
+  stroke: var(--chart-grid);
 }
 
 .recharts-cartesian-axis-tick text,
 .recharts-legend-item-text {
-  fill: #9aa6bf;
+  fill: var(--color-ink-muted);
 }
 
 .recharts-default-tooltip {
-  background-color: #0b1530 !important;
+  background-color: var(--tooltip-bg) !important;
   border: 1px solid #d4a85355 !important;
   border-radius: 10px;
 }
 
 .recharts-tooltip-label {
-  color: #f3eee3 !important;
+  color: var(--color-ink) !important;
 }
 
 @keyframes marquee {
@@ -154,8 +227,8 @@ nav button {
 /* Blueprint grid background, faded at the edges */
 .bg-grid {
   background-image:
-    linear-gradient(#ffffff0a 1px, transparent 1px),
-    linear-gradient(90deg, #ffffff0a 1px, transparent 1px);
+    linear-gradient(var(--grid-line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
   background-size: 56px 56px;
   mask-image: radial-gradient(ellipse 80% 70% at 50% 40%, #000 40%, transparent 100%);
 }
@@ -168,7 +241,7 @@ nav button {
 }
 
 .text-gradient-gold {
-  background: linear-gradient(100deg, #b8903f, #f3d48c 45%, #d4a853 70%, #b8903f);
+  background: var(--gold-grad);
   background-size: 200% auto;
   -webkit-background-clip: text;
   background-clip: text;
@@ -183,8 +256,9 @@ nav button {
 /* Card with gold edge glow on hover */
 .card-tech {
   position: relative;
-  background: linear-gradient(160deg, #0f1c3d, #0a142c);
-  border: 1px solid #ffffff14;
+  background: linear-gradient(160deg, var(--card-a), var(--card-b));
+  border: 1px solid var(--card-line);
+  box-shadow: var(--card-shadow);
   transition: transform .35s ease, border-color .35s ease, box-shadow .35s ease;
 }
 

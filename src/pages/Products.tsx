@@ -495,7 +495,7 @@ export default function Products() {
                         </Link>
                         <a data-ev-id="ev_2eb070dd5a"
                     href="tel:03-1234567"
-                    className="inline-flex items-center justify-center gap-2 border-2 border-gold/40 text-ink font-semibold px-6 py-3 rounded-lg hover:bg-navy hover:text-white transition-colors">
+                    className="inline-flex items-center justify-center gap-2 border-2 border-gold/40 text-ink font-semibold px-6 py-3 rounded-lg hover:bg-navy hover:text-[#fff] transition-colors">
 
                           <span data-ev-id="ev_892cde2bf9">שוחח עם יועץ</span>
                         </a>

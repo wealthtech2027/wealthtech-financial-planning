@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { Link, useLocation } from 'react-router';
 import { ScanSearch, MessageCircle } from 'lucide-react';
 
-const WHATSAPP_URL = `https://wa.me/972508210573?text=${encodeURIComponent('שלום, אשמח לקבל פרטים נוספים על השירותים שלכם')}`;
+const WHATSAPP_URL = `https://wa.me/972545009686?text=${encodeURIComponent('שלום, אשמח לקבל פרטים נוספים על השירותים שלכם')}`;
 
 // Pages that already are the conversion step - no need for the bar there
 const HIDDEN_ON = ['/rights-check', '/onboarding', '/pension-research', '/pension-research-thanks'];

@@ -41,7 +41,7 @@ const sections = [
   },
   {
     title: 'יצירת קשר',
-    text: 'לשאלות בנוגע לתקנון ניתן לפנות בדוא"ל service@wealthtech.co.il או בטלפון 050-8210573.'
+    text: 'לשאלות בנוגע לתקנון ניתן לפנות בדוא"ל service@wealthtech.co.il או בטלפון 054-5009686.'
   }
 ];
 

@@ -135,7 +135,7 @@ export function AccessibilityWidget() {
                 <button data-ev-id="ev_1e82b02dde"
               onClick={decreaseFontSize}
               disabled={settings.fontSize <= 80}
-              className="w-12 h-12 rounded-xl bg-surface border border-border flex items-center justify-center hover:bg-navy hover:text-white hover:border-gold/40 transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
+              className="w-12 h-12 rounded-xl bg-surface border border-border flex items-center justify-center hover:bg-navy hover:text-[#fff] hover:border-gold/40 transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
               aria-label="הקטן טקסט">
 
                   <Minus className="w-5 h-5" />
@@ -149,7 +149,7 @@ export function AccessibilityWidget() {
                 <button data-ev-id="ev_c6847c5fcd"
               onClick={increaseFontSize}
               disabled={settings.fontSize >= 150}
-              className="w-12 h-12 rounded-xl bg-surface border border-border flex items-center justify-center hover:bg-navy hover:text-white hover:border-gold/40 transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
+              className="w-12 h-12 rounded-xl bg-surface border border-border flex items-center justify-center hover:bg-navy hover:text-[#fff] hover:border-gold/40 transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
               aria-label="הגדל טקסט">
 
                   <Plus className="w-5 h-5" />

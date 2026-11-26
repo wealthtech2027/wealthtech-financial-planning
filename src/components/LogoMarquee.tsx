@@ -55,7 +55,7 @@ export function LogoMarquee({ variant = 'light', title = 'מטפלים בלקו�
       key={`${setKey}-${company.name}`}
       src={company.logo}
       alt={setKey === 'first' ? company.name : ''}
-      className={`${company.tall ? 'h-9 sm:h-10' : 'h-6 sm:h-7'} w-auto max-w-[150px] object-contain brightness-0 invert opacity-55 hover:opacity-100 transition-opacity duration-300`} />
+      className={`${company.tall ? 'h-9 sm:h-10' : 'h-6 sm:h-7'} w-auto max-w-[150px] object-contain logo-mono opacity-55 hover:opacity-100 transition-opacity duration-300`} />
 
     )}
     </div>;

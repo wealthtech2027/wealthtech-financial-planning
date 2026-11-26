@@ -7,7 +7,7 @@ import { pushDataLayerEvent } from '@/lib/dataLayer';
 
 const META_PIXEL_ID = '1439645368271393'; // "וולת'טק - מחקר פנסיוני"
 const LEAD_FLAG = 'pr_lead_submitted';
-const WHATSAPP_URL = `https://wa.me/972508210573?text=${encodeURIComponent('שלום, השארתי פרטים בעמוד מחקר הפנסיה')}`;
+const WHATSAPP_URL = `https://wa.me/972545009686?text=${encodeURIComponent('שלום, השארתי פרטים בעמוד מחקר הפנסיה')}`;
 
 /**
  * Thank-you page of the pension research campaign. A separate URL so ad platforms (Taboola, Meta, Google)
@@ -68,10 +68,10 @@ export default function PensionResearchThanks() {
                 כתבו לנו בוואטסאפ
               </a>
               <a
-                href="tel:0508210573"
+                href="tel:0545009686"
                 className="inline-flex items-center justify-center gap-2 border border-gold/50 text-ink hover:border-gold px-6 py-3 rounded-lg transition-colors">
                 <Phone className="w-5 h-5 text-gold" />
-                <span dir="ltr">050-8210573</span>
+                <span dir="ltr">054-5009686</span>
               </a>
             </div>
 
@@ -88,7 +88,7 @@ export default function PensionResearchThanks() {
           <p>וולת׳טק סוכנות לביטוח (2015) בע״מ, ח.פ. 515186971. כתובת: הסדנאות 8, הרצליה.</p>
           <p>
             דוא״ל: <a href="mailto:service@wealthtech.co.il" className="text-gold hover:underline">service@wealthtech.co.il</a>
-            {' · '}טלפון: <a href="tel:0508210573" className="text-gold hover:underline" dir="ltr">050-8210573</a>
+            {' · '}טלפון: <a href="tel:0545009686" className="text-gold hover:underline" dir="ltr">054-5009686</a>
           </p>
           <p>נציג מורשה: אודי חברוני, מורשה מטעם הרשות לניירות ערך ומשרד האוצר.</p>
           <p className="mt-2">

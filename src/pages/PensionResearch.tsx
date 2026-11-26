@@ -126,7 +126,7 @@ export default function PensionResearch() {
       window.location.assign(`/pension-research-thanks${window.location.search}`);
     } catch (err) {
       console.error('Error submitting pension research lead:', err);
-      setSubmitError('אירעה שגיאה בשליחה. נסו שוב או התקשרו אלינו: 050-8210573');
+      setSubmitError('אירעה שגיאה בשליחה. נסו שוב או התקשרו אלינו: 054-5009686');
     } finally {
       setSubmitting(false);
     }
@@ -416,7 +416,7 @@ export default function PensionResearch() {
           <p>וולת׳טק סוכנות לביטוח (2015) בע״מ, ח.פ. 515186971. כתובת: הסדנאות 8, הרצליה.</p>
           <p>
             דוא״ל: <a href="mailto:service@wealthtech.co.il" className="text-gold hover:underline">service@wealthtech.co.il</a>
-            {' · '}טלפון: <a href="tel:0508210573" className="text-gold hover:underline" dir="ltr">050-8210573</a>
+            {' · '}טלפון: <a href="tel:0545009686" className="text-gold hover:underline" dir="ltr">054-5009686</a>
           </p>
           <p>נציג מורשה: אודי חברוני, מורשה מטעם הרשות לניירות ערך ומשרד האוצר.</p>
           <p className="mt-2">

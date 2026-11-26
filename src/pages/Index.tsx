@@ -850,7 +850,7 @@ export default function Index() {
                   </div>
                   <div data-ev-id="ev_e36d2410ba">
                     <div data-ev-id="ev_c5c2ab041e" className="text-sm text-ink-muted">טלפון</div>
-                    <div data-ev-id="ev_3f4e8fd215" className="text-ink font-semibold">09-9611352 | 050-8210573</div>
+                    <div data-ev-id="ev_3f4e8fd215" className="text-ink font-semibold">09-9611352 | 054-5009686</div>
                   </div>
                 </div>
                 
