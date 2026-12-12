@@ -442,6 +442,21 @@ export default function Index() {
               videoId="XIXy_MuYlcQ"
               title="זינק ל-2.4 מיליון שקל: אלו קרנות הפנסיה שהובילו בתשואות" />
           </Reveal>
+
+          <Reveal>
+            <div className="text-center mt-14 mb-6">
+              <h3 className="text-2xl sm:text-3xl font-extrabold text-white mb-2 text-balance">
+                תיק ההשקעות המסורתי כבר לא מספיק למשקיעים
+              </h3>
+              <p className="text-white/70 text-base sm:text-lg text-pretty max-w-2xl mx-auto">
+                אודי חברוני בערוץ 10, ערוץ הכלכלה של ישראל, על תיק 60/40 ומה משתנה בו.
+              </p>
+            </div>
+            <YouTubeFacade
+              videoId="qy4AJ6e23O8"
+              start={221}
+              title="תיק ההשקעות המסורתי כבר לא מספיק למשקיעים" />
+          </Reveal>
         </div>
       </section>
 
